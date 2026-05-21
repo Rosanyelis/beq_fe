@@ -12,13 +12,7 @@ interface SelectOption {
 
 interface UseServiceSheetSynchronizationProps {
   client_id: SelectOption;
-  formik: FormikProps<
-    | ICreateModuleRequest
-    | (IUpdateModuleRequest & {
-        multiple_services?: string[];
-        multiple_products?: string[];
-      })
-  >;
+  formik: FormikProps<ICreateModuleRequest | IUpdateModuleRequest>;
   setClientId: (value: SelectOption) => void;
   selectedServices: string[];
   selectedProducts: string[];

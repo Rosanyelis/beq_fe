@@ -146,23 +146,13 @@ export const InventoryReport: FC = () => {
           plugins: {
             legend: {
               position: "top" as const,
-              animation: {
-                animateRotate: true,
-                animateScale: true,
-              },
             },
             title: {
               display: true,
               text: "Movimiento de Inventario",
-              animation: {
-                animateRotate: true,
-              },
             },
             tooltip: {
               enabled: true,
-              animation: {
-                animateRotate: true,
-              },
               callbacks: {
                 label: function (context) {
                   return `${context.dataset.label}: ${context.parsed.y}`;
@@ -175,13 +165,11 @@ export const InventoryReport: FC = () => {
               beginAtZero: true,
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
             x: {
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
           },

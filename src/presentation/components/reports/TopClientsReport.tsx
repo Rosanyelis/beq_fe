@@ -132,23 +132,13 @@ export const TopClientsReport: FC = () => {
           plugins: {
             legend: {
               position: "top" as const,
-              animation: {
-                animateRotate: true,
-                animateScale: true,
-              },
             },
             title: {
               display: true,
               text: "Top 10 Clientes",
-              animation: {
-                animateRotate: true,
-              },
             },
             tooltip: {
               enabled: true,
-              animation: {
-                animateRotate: true,
-              },
               callbacks: {
                 label: function (context) {
                   if (context.datasetIndex === 0) {
@@ -169,7 +159,6 @@ export const TopClientsReport: FC = () => {
               },
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
             y1: {
@@ -182,7 +171,6 @@ export const TopClientsReport: FC = () => {
             x: {
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
           },

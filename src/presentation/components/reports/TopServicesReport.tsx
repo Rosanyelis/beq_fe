@@ -133,23 +133,13 @@ export const TopServicesReport: FC = () => {
           plugins: {
             legend: {
               position: "top" as const,
-              animation: {
-                animateRotate: true,
-                animateScale: true,
-              },
             },
             title: {
               display: true,
               text: "Top 10 Servicios Más Solicitados",
-              animation: {
-                animateRotate: true,
-              },
             },
             tooltip: {
               enabled: true,
-              animation: {
-                animateRotate: true,
-              },
               callbacks: {
                 label: function (context) {
                   if (context.datasetIndex === 0) {
@@ -165,7 +155,6 @@ export const TopServicesReport: FC = () => {
               beginAtZero: true,
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
             x1: {
@@ -184,7 +173,6 @@ export const TopServicesReport: FC = () => {
               beginAtZero: true,
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
           },

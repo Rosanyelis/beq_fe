@@ -57,76 +57,47 @@ const isVideoUrl = (url: string): boolean => {
   return false;
 };
 
-// Función para parsear multimedia que pueden venir como string JSON o array
-const parseMediaArray = (data: any): MediaItem[] => {
-  if (!data) return [];
-  
-  // Si es un array
-  if (Array.isArray(data)) {
-    return data
-      .map((item) => {
-        // Si el item es un objeto con propiedad 'url'
-        if (typeof item === "object" && item !== null && "url" in item) {
-          const url = item.url || "";
-          return {
-            id: item.id,
-            url: url,
-            type: item.type || item.mime_type,
-            mime_type: item.mime_type || item.type,
-          };
-        }
-        // Si es un string, construir la URL completa
-        if (typeof item === "string") {
-          return {
-            url: buildFullUrl(item),
-            type: isVideoUrl(item) ? "video" : "image",
-          };
-        }
-        return null;
-      })
-      .filter((item): item is MediaItem => Boolean(item && item.url));
+const toMediaItem = (item: unknown): MediaItem | null => {
+  if (typeof item === "object" && item !== null && "url" in item) {
+    const record = item as { id?: number; url?: string; type?: string; mime_type?: string };
+    const url = record.url || "";
+    if (!url) return null;
+    return {
+      id: record.id,
+      url,
+      type: record.type || record.mime_type || "image",
+      mime_type: record.mime_type || record.type,
+    };
   }
-  
-  // Si es un string, intentar parsearlo como JSON
+  if (typeof item === "string" && item) {
+    return {
+      url: buildFullUrl(item),
+      type: isVideoUrl(item) ? "video" : "image",
+    };
+  }
+  return null;
+};
+
+// Función para parsear multimedia que pueden venir como string JSON o array
+const parseMediaArray = (data: unknown): MediaItem[] => {
+  if (!data) return [];
+
+  if (Array.isArray(data)) {
+    return data.map(toMediaItem).filter((item): item is MediaItem => item !== null);
+  }
+
   if (typeof data === "string") {
     try {
-      const parsed = JSON.parse(data);
+      const parsed: unknown = JSON.parse(data);
       if (Array.isArray(parsed)) {
-        return parsed
-          .map((item) => {
-            if (typeof item === "object" && item !== null && "url" in item) {
-              const url = item.url || "";
-              return {
-                id: item.id,
-                url: url,
-                type: item.type || item.mime_type,
-                mime_type: item.mime_type || item.type,
-              };
-            }
-            if (typeof item === "string") {
-              return {
-                url: buildFullUrl(item),
-                type: isVideoUrl(item) ? "video" : "image",
-              };
-            }
-            return null;
-          })
-          .filter((item): item is MediaItem => Boolean(item && item.url));
+        return parsed.map(toMediaItem).filter((item): item is MediaItem => item !== null);
       }
-      // Si es un string simple, tratarlo como una URL
-      return [{
-        url: buildFullUrl(data),
-        type: isVideoUrl(data) ? "video" : "image",
-      }].filter(Boolean);
+      return [toMediaItem(data)].filter((item): item is MediaItem => item !== null);
     } catch {
-      // Si no es JSON válido, tratarlo como una URL simple
-      return [{
-        url: buildFullUrl(data),
-        type: isVideoUrl(data) ? "video" : "image",
-      }].filter(Boolean);
+      return [toMediaItem(data)].filter((item): item is MediaItem => item !== null);
     }
   }
-  
+
   return [];
 };
 

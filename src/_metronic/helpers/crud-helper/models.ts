@@ -62,7 +62,8 @@ export type SearchState = {
 
 export type Response<T> = {
   data: T;
-  totalCount: number;
+  totalCount?: number;
+  total?: number;
   page: number;
   pageSize: number;
   payload?: {

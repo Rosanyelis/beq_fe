@@ -92,6 +92,7 @@ export interface IListModuleQueryRequest {
 // Item para la tabla/listado
 export interface IListItem extends IModule {
   status_name?: string; // Nombre del estado (Activo/Inactivo)
+  category_name?: string; // Nombre de categoría para UI
   price?: number; // Precio del módulo de inventario (último costo final unitario)
   current_price?: number; // Precio actual desde el inventario (para with-prices)
   historical_amount?: number; // Precio histórico de la hoja de servicio (para with-prices)

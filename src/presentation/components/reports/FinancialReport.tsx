@@ -176,23 +176,13 @@ export const FinancialReport: FC = () => {
           plugins: {
             legend: {
               position: "top" as const,
-              animation: {
-                animateRotate: true,
-                animateScale: true,
-              },
             },
             title: {
               display: true,
               text: "Evolución Financiera",
-              animation: {
-                animateRotate: true,
-              },
             },
             tooltip: {
               enabled: true,
-              animation: {
-                animateRotate: true,
-              },
               callbacks: {
                 label: function (context) {
                   return `${context.dataset.label}: S/ ${context.parsed.y.toFixed(2)}`;
@@ -210,13 +200,11 @@ export const FinancialReport: FC = () => {
               },
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
             x: {
               grid: {
                 color: "rgba(0, 0, 0, 0.05)",
-                drawBorder: false,
               },
             },
           },

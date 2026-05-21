@@ -7,4 +7,5 @@ export const URLS = {
 	DELETE: `${API_URL}/service_sheet`, // append /:id (soft delete)
 	REPORT: `${API_URL}/service_sheet/report`, // append /:id/report
 	LIST_BY_STATE: `${API_URL}/service_sheet/list-by-state`,
+	SET_OBSERVED: `${API_URL}/service_sheet/set-observed`,
 };

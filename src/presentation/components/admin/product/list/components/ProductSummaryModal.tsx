@@ -1,6 +1,6 @@
 import React, { FC } from "react";
 import ModalComponent from "../../../../shared/Modal";
-import { IListItem } from "../../../../../../../domain/models/admin/product/ModuleModel";
+import { IListItem } from "../../../../../../domain/models/admin/product/ModuleModel";
 import { ArrayInfoCell } from "../table/columns/ArrayInfoCell";
 import { NumberInfoCell } from "../table/columns/NumberInfoCell";
 import { BooleanInfoCell } from "../table/columns/BooleanInfoCell";

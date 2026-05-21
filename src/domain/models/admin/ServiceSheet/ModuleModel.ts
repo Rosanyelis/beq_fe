@@ -19,6 +19,9 @@ export enum ServiceSheetProcessStatus {
   LISTO_ENTREGA = "LISTO_ENTREGA",
   CERRADA = "CERRADA",
   RECHAZADA = "RECHAZADA",
+  EN_PROCESO = "EN_PROCESO",
+  POR_RECOGER = "POR_RECOGER",
+  FINALIZADO = "FINALIZADO",
 }
 
 // Interfaz principal de ServiceSheet (hoja de servicio)
@@ -82,12 +85,15 @@ export interface IListItem {
   client_phone?: string;
   store_name?: string;
   url_file?: string | null;
+  vehicle_serial_code?: string;
+  vehicle_id?: number;
 }
 
 // esta es la interfaz de la respuesta de la consulta de lista de items
 export interface IListModuleQueryResponse {
   data: IListItem[];
-  totalCount: number;
+  totalCount?: number;
+  total?: number;
   page: number;
   pageSize: number;
 }
@@ -175,7 +181,12 @@ export interface IGetModuleByIdRequest {
 }
 
 // esta es la interfaz de la respuesta de la peticion de obtencion de item por id
-export interface IGetModuleByIdResponse extends IModule {}
+export interface IGetModuleByIdResponse extends IModule {
+  historical_prices?: string | null;
+  historical_product_prices?: string | null;
+  multiple_services?: string[] | IItemWithQuantity[];
+  multiple_products?: string[] | IItemWithQuantity[];
+}
 
 // esta es la interfaz de la peticion de desactivacion de item por id
 export interface IDisableByIdRequest {
@@ -227,6 +238,16 @@ export interface IServiceSheetByStateItem {
   total?: number; // Total calculado: (servicios + productos + extra_amount - descuento) * 1.18 (IGV 18%)
   historical_prices?: string | null; // Precios históricos de servicios almacenados (JSON string)
   historical_product_prices?: string | null; // Precios históricos de productos almacenados (JSON string)
+  client_document_number?: string;
+  client_phone?: string;
+  vehicle_serial_code?: string;
+  vehicle_id?: number;
+  delivery_date?: string;
+  url_file?: string | null;
+  technician_observations?: string | null;
+  observations?: string | null;
+  observation_images?: string | unknown[] | null;
+  observation_videos?: string | unknown[] | null;
 }
 
 // Interfaz para el grupo de hojas de servicio por estado
@@ -252,6 +273,18 @@ export interface IListByStateResponse {
 // Interfaz para los filtros del endpoint list-by-state
 // Todos los parámetros son opcionales
 // Si no se proporciona rango de fechas, usa el mes actual (primer día a último día)
+export interface ISetObservedRequest {
+  id: number;
+  observation: string;
+  images?: File[];
+}
+
+export interface ISetObservedResponse {
+  status?: boolean;
+  data?: unknown;
+  message?: string;
+}
+
 export interface IListByStateFilters {
   startDate?: string; // YYYY-MM-DD - Si no se proporciona, usa primer día del mes actual
   endDate?: string; // YYYY-MM-DD - Si no se proporciona, usa último día del mes actual

@@ -84,18 +84,21 @@ export const useServiceSheetForm = ({
       const servicePricesMap = new Map<number, number>();
       
       // Usar servicesItems si está disponible, sino usar values.multiple_services
-      const servicesToProcess = servicesItems.length > 0 
-        ? servicesItems 
-        : (Array.isArray(values.multiple_services) && values.multiple_services.length > 0
-            ? values.multiple_services.map((item: any) => {
-                if (typeof item === 'object' && item !== null && 'id' in item) {
-                  return { id: Number(item.id), amount: Number(item.amount || 1) };
+      const servicesToProcess: Array<{ id: number; amount: number }> =
+        servicesItems.length > 0
+          ? servicesItems
+          : Array.isArray(values.multiple_services) && values.multiple_services.length > 0
+            ? (values.multiple_services as Array<string | { id: number; amount?: number }>).map(
+                (item) => {
+                  if (typeof item === "object" && item !== null && "id" in item) {
+                    return { id: Number(item.id), amount: Number(item.amount || 1) };
+                  }
+                  return { id: Number(item), amount: 1 };
                 }
-                return { id: Number(item), amount: 1 };
-              })
-            : []);
-      
-      servicesToProcess.forEach((item) => {
+              )
+            : [];
+
+      servicesToProcess.forEach((item: { id: number; amount: number }) => {
         const id = Number(item.id);
         const amount = Math.max(1, Math.floor(item.amount || 1));
         if (serviceIdsMap.has(id)) {
@@ -129,18 +132,21 @@ export const useServiceSheetForm = ({
       const productPricesMap = new Map<number, number>();
       
       // Usar productsItems si está disponible, sino usar values.multiple_products
-      const productsToProcess = productsItems.length > 0 
-        ? productsItems 
-        : (Array.isArray(values.multiple_products) && values.multiple_products.length > 0
-            ? values.multiple_products.map((item: any) => {
-                if (typeof item === 'object' && item !== null && 'id' in item) {
-                  return { id: Number(item.id), amount: Number(item.amount || 1) };
+      const productsToProcess: Array<{ id: number; amount: number }> =
+        productsItems.length > 0
+          ? productsItems
+          : Array.isArray(values.multiple_products) && values.multiple_products.length > 0
+            ? (values.multiple_products as Array<string | { id: number; amount?: number }>).map(
+                (item) => {
+                  if (typeof item === "object" && item !== null && "id" in item) {
+                    return { id: Number(item.id), amount: Number(item.amount || 1) };
+                  }
+                  return { id: Number(item), amount: 1 };
                 }
-                return { id: Number(item), amount: 1 };
-              })
-            : []);
-      
-      productsToProcess.forEach((item) => {
+              )
+            : [];
+
+      productsToProcess.forEach((item: { id: number; amount: number }) => {
         const id = Number(item.id);
         const amount = Math.max(1, Math.floor(item.amount || 1));
         if (productIdsMap.has(id)) {

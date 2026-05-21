@@ -185,7 +185,7 @@ const setObservedRepository: IModuleRepository["setObserved"] = async ({
 
 	// Agregar imágenes si existen
 	if (payload.images && payload.images.length > 0) {
-		payload.images.forEach((image) => {
+		payload.images.forEach((image: File) => {
 			formData.append("images", image);
 		});
 	}
