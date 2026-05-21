@@ -1,0 +1,31 @@
+image: node:20.12.1
+
+pipelines:
+  branches:
+    UAT:
+      - step:
+          name: Installation
+          caches:
+            - node
+          script:
+            - npm install
+            - npm run build
+          artifacts:
+            - dist/** # Save build for next steps
+      - step:
+          name: Deploy
+          deployment: Test
+          script:
+            - echo "$(ls -la)"
+            - echo "$(ls -la dist)"
+            - pipe: atlassian/ftp-deploy:0.4.0
+              variables:
+                USER: $FTP_USER
+                PASSWORD: $FTP_PASSWORD
+                SERVER: $FTP_SERVER
+                REMOTE_PATH: 'emovesys.holinsys.net/public_html'
+                LOCAL_PATH: 'dist' # Optional
+                # DEBUG: '<boolean>' # Optional
+                # SET_ARGS: '<string>' # Optional.
+                # EXTRA_ARGS: '<string>' # Optional.
+                # DELETE_FLAG: '<boolean>' # Optional.

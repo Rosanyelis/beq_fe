@@ -1,0 +1,194 @@
+{
+    "Data": [
+        {
+            "Id": 1,
+            "Ruc": "20304050607",
+            "BusinessName": "Tech Solutions SAC",
+            "Address": "Av. Los Pr\u00f3ceres 123, Lima",
+            "IsActive": true,
+            "ImageAttachmentId": 12345,
+            "ImageAttachmentUrl": "https://example.com/image.jpg",
+            "CreatedAt": "2025-01-20T15:30:00Z",
+            "Observations": "Cliente frecuente",
+            "Contacts": [
+                {
+                    "Name": "Carlos G\u00f3mez",
+                    "Email": "carlos@techsolutions.com",
+                    "PhoneNumber": "987654321",
+                    "Position": "Gerente de Ventas"
+                }
+            ]
+        },
+        {
+            "Id": 2,
+            "Ruc": "30506070809",
+            "BusinessName": "Innova Corp",
+            "Address": "Calle Las Palmeras 456, Arequipa",
+            "IsActive": false,
+            "ImageAttachmentId": null,
+            "ImageAttachmentUrl": null,
+            "CreatedAt": "2024-12-10T10:00:00Z",
+            "Observations": "Requiere aprobaci\u00f3n de cr\u00e9dito",
+            "Contacts": [
+                {
+                    "Name": "Mar\u00eda Torres",
+                    "Email": "maria@innovacorp.com",
+                    "PhoneNumber": "921234567",
+                    "Position": "Directora Financiera"
+                }
+            ]
+        },
+        {
+            "Id": 3,
+            "Ruc": "10293847561",
+            "BusinessName": "EcoGreen Peru",
+            "Address": "Jr. Amazonas 789, Cusco",
+            "IsActive": true,
+            "ImageAttachmentId": 56789,
+            "ImageAttachmentUrl": "https://example.com/eco.jpg",
+            "CreatedAt": "2023-06-15T08:45:00Z",
+            "Observations": "Interesado en servicios de transporte",
+            "Contacts": [
+                {
+                    "Name": "Luis Paredes",
+                    "Email": "luis@ecogreen.com",
+                    "PhoneNumber": "987654123",
+                    "Position": "CEO"
+                }
+            ]
+        },
+        {
+            "Id": 4,
+            "Ruc": "30314253647",
+            "BusinessName": "GreenTech Ltda",
+            "Address": "Calle Verde 500, Trujillo",
+            "IsActive": true,
+            "ImageAttachmentId": 56790,
+            "ImageAttachmentUrl": "https://example.com/greentech.jpg",
+            "CreatedAt": "2025-01-05T11:30:00Z",
+            "Observations": "Nuevo cliente",
+            "Contacts": [
+                {
+                    "Name": "Ana L\u00f3pez",
+                    "Email": "ana@greentech.com",
+                    "PhoneNumber": "986543210",
+                    "Position": "Directora de Marketing"
+                }
+            ]
+        },
+        {
+            "Id": 5,
+            "Ruc": "60507080910",
+            "BusinessName": "Smart Technologies",
+            "Address": "Av. Inteligente 1234, Lima",
+            "IsActive": false,
+            "ImageAttachmentId": null,
+            "ImageAttachmentUrl": null,
+            "CreatedAt": "2024-11-30T09:00:00Z",
+            "Observations": "En revisi\u00f3n",
+            "Contacts": [
+                {
+                    "Name": "Jos\u00e9 Rodr\u00edguez",
+                    "Email": "jose@smarttech.com",
+                    "PhoneNumber": "995432109",
+                    "Position": "CTO"
+                }
+            ]
+        },
+        {
+            "Id": 6,
+            "Ruc": "80910111213",
+            "BusinessName": "Digital Innovators",
+            "Address": "Calle Digital 700, Arequipa",
+            "IsActive": true,
+            "ImageAttachmentId": 67890,
+            "ImageAttachmentUrl": "https://example.com/digital.jpg",
+            "CreatedAt": "2025-01-12T14:00:00Z",
+            "Observations": "Cliente regular",
+            "Contacts": [
+                {
+                    "Name": "Carlos Mendoza",
+                    "Email": "carlos@digital.com",
+                    "PhoneNumber": "912345678",
+                    "Position": "Jefe de IT"
+                }
+            ]
+        },
+        {
+            "Id": 7,
+            "Ruc": "98765432101",
+            "BusinessName": "Auto Parts SAC",
+            "Address": "Av. Automotriz 456, Piura",
+            "IsActive": true,
+            "ImageAttachmentId": 78901,
+            "ImageAttachmentUrl": "https://example.com/autoparts.jpg",
+            "CreatedAt": "2024-12-22T10:00:00Z",
+            "Observations": "En seguimiento",
+            "Contacts": [
+                {
+                    "Name": "Ricardo Vargas",
+                    "Email": "ricardo@autoparts.com",
+                    "PhoneNumber": "923456789",
+                    "Position": "Gerente de Operaciones"
+                }
+            ]
+        },
+        {
+            "Id": 8,
+            "Ruc": "12345678910",
+            "BusinessName": "Food Industries",
+            "Address": "Calle Sabor 123, Lima",
+            "IsActive": false,
+            "ImageAttachmentId": 12346,
+            "ImageAttachmentUrl": "https://example.com/foodindustries.jpg",
+            "CreatedAt": "2025-01-01T08:00:00Z",
+            "Observations": "Pendiente aprobaci\u00f3n",
+            "Contacts": [
+                {
+                    "Name": "Luc\u00eda Hern\u00e1ndez",
+                    "Email": "lucia@foodindustries.com",
+                    "PhoneNumber": "912345678",
+                    "Position": "Gerente de Ventas"
+                }
+            ]
+        },
+        {
+            "Id": 9,
+            "Ruc": "23456789012",
+            "BusinessName": "PharmaCorp",
+            "Address": "Av. Salud 101, Cusco",
+            "IsActive": true,
+            "ImageAttachmentId": 89012,
+            "ImageAttachmentUrl": "https://example.com/pharma.jpg",
+            "CreatedAt": "2025-01-18T13:30:00Z",
+            "Observations": "Seguimiento mensual",
+            "Contacts": [
+                {
+                    "Name": "Marcos D\u00edaz",
+                    "Email": "marcos@pharmacorp.com",
+                    "PhoneNumber": "944567890",
+                    "Position": "Director General"
+                }
+            ]
+        },
+        {
+            "Id": 10,
+            "Ruc": "34567890123",
+            "BusinessName": "Retail Solutions",
+            "Address": "Calle Retail 300, Lima",
+            "IsActive": true,
+            "ImageAttachmentId": 89013,
+            "ImageAttachmentUrl": "https://example.com/retail.jpg",
+            "CreatedAt": "2024-12-05T17:30:00Z",
+            "Observations": "Cliente recurrente",
+            "Contacts": [
+                {
+                    "Name": "Juan P\u00e9rez",
+                    "Email": "juan@retailsolutions.com",
+                    "PhoneNumber": "923456789",
+                    "Position": "Jefe de Compras"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+import { KTCard } from "../../../../../_metronic/helpers";
+import { Content } from "../../../../../_metronic/layout/components/content";
+import { ToolbarWrapper } from "../../../../../_metronic/layout/components/toolbar";
+import { ListViewProvider } from "../../../../context/admin/equipment/ListViewProvider";
+import { QueryRequestProvider } from "../../../../context/admin/equipment/QueryRequestProvider";
+import { QueryResponseProvider } from "../../../../context/admin/equipment/QueryResponseProvider";
+import { HeaderTable } from "./components/header/HeaderTable";
+import { TableList } from "./table/TableList";
+
+const ListItem = () => {
+  return (
+    <>
+      <KTCard>
+        <HeaderTable />
+        <TableList />
+      </KTCard>
+    </>
+  );
+};
+
+const ContexTable = () => (
+  <QueryRequestProvider>
+    <QueryResponseProvider>
+      <ListViewProvider>
+        <ToolbarWrapper />
+        <Content>
+          <ListItem />
+        </Content>
+      </ListViewProvider>
+    </QueryResponseProvider>
+  </QueryRequestProvider>
+);
+
+export { ContexTable };
+
+

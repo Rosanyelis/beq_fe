@@ -1,0 +1,39 @@
+{
+    "Data": [
+        {
+            "Id": 1,
+            "title": "Aprobación de Requerimiento",
+            "Last_created": "usuario1",
+            "CreatedAt": "2025-01-01T10:00:00Z",
+            "Status": "Activo"
+        },
+        {
+            "Id": 2,
+            "title": "Revisión de Propuesta",
+            "Last_created": "usuario2",
+            "CreatedAt": "2025-01-05T15:30:00Z",
+            "Status": "Inactivo"
+        },
+        {
+            "Id": 3,
+            "title": "Asignación de Recursos",
+            "Last_created": "usuario3",
+            "CreatedAt": "2025-01-10T08:45:00Z",
+            "Status": "Activo"
+        },
+        {
+            "Id": 4,
+            "title": "Evaluación de Proyecto",
+            "Last_created": "usuario4",
+            "CreatedAt": "2025-01-15T12:20:00Z",
+            "Status": "Inactivo"
+        },
+        {
+            "Id": 5,
+            "title": "Aprobación de Presupuesto",
+            "Last_created": "usuario5",
+            "CreatedAt": "2025-01-20T14:10:00Z",
+            "Status": "Activo"
+        }
+    ]
+}

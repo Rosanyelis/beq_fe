@@ -1,0 +1,64 @@
+{
+    "Data": [
+        {
+            "Id": 1,
+            "NPropuesta": "PER-100-01-001",
+            "Client": "Cliente prueba",
+            "Status": "Activo",
+            "CreatedAt": "2025-01-01T10:00:00Z",
+            "CreatedByName": "Juan Perez",
+            "LastModifiedByName": "Juan Perez",
+            "LastModified": "2025-01-01T10:00:00Z",
+            "Formulario": [
+                {
+                    "Id": 1,
+                    "Name": "Formulario A",
+                    "Title": "Evaluación inicial",
+                    "Importe": 790.00,
+                    "Type": "Simple",
+                    "Status": "Inactivo",
+                    "CreatedAt": "2025-01-01T10:00:00Z",
+                    "CreatedByName": "Juan Perez",
+                    "LastModifiedByName": "Juan Perez",
+                    "LastModified": "2025-01-01T10:00:00Z"
+                }
+            ]
+        },
+        {
+            "Id": 2,
+            "NPropuesta": "PER-100-01-002",
+            "Client": "Cliente Beta",
+            "CreatedAt": "2025-01-02T12:30:00Z",   
+            "CreatedByName": "Juan Perez",
+            "LastModifiedByName": "Juan Perez",
+            "LastModified": "2025-01-02T12:30:00Z",
+            "Status": "Inactivo",
+            "Formulario": [
+                {
+                    "Id": 1,
+                    "Name": "Formulario B",
+                    "Title": "Análisis de costos",
+                    "Importe": 1200.50,
+                    "Type": "Complejo",
+                    "Status": "Activo",
+                    "CreatedAt": "2025-01-02T12:30:00Z",
+                    "CreatedByName": "Juan Perez",
+                    "LastModifiedByName": "Juan Perez",
+                    "LastModified": "2025-01-02T12:30:00Z"
+                },
+                {
+                    "Id": 2,
+                    "Name": "Formulario C",
+                    "Title": "Revisión técnica",
+                    "Importe": 500.00,
+                    "Type": "Simple",
+                    "Status": "Activo",
+                    "CreatedAt": "2025-01-02T12:30:00Z",
+                    "CreatedByName": "Juan Perez",
+                    "LastModifiedByName": "Juan Perez",
+                    "LastModified": "2025-01-02T12:30:00Z"
+                }
+            ]
+        }
+    ]
+}

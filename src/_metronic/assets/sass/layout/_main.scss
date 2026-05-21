@@ -1,0 +1,71 @@
+//
+// Main
+//
+
+// Desktop mode
+@include media-breakpoint-up(lg) {
+	.app-main {
+		:not([data-kt-app-footer-fixed="true"]) & {
+			.app-content {
+				padding-bottom: 0 !important;
+			}
+		}
+
+		[data-kt-app-footer-fixed="true"] & {
+			.app-content {
+				padding-bottom: $app-content-padding-y !important;
+			}
+		}
+	}
+
+}
+
+// Estilos para la búsqueda avanzada homologacion
+.advanced-search-container {
+	max-height: 0;
+	overflow: hidden;
+	opacity: 0;
+	transition: max-height .8s ease, opacity .8s;
+
+	&.visible {
+		max-height: 400px; // Ajusta el tamaño según el contenido
+		opacity: 1;
+	}
+
+	&.hidden {
+		max-height: 0;
+		opacity: 1;
+	}
+}
+
+// 
+
+/* Estilo para el fondo de la página auth */
+.login-card {
+	background: #222428;
+	opacity: 90%;
+}
+
+.alert-cookie {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: rgba(0, 0, 0, 0.7);
+	color: #FFFFFF;
+
+	& button {
+		background: #00049E !important;
+		color: #FFFFFF;
+	}
+}
+
+.btn-manage-cookie {
+	background: rgba(0, 0, 0, 0.7);
+	color: #FFFFFF;
+	border-radius: 0;
+
+	&:hover {
+		background: rgba(0, 0, 0, 0.7);
+		color: #FFFFFF;
+	}
+}

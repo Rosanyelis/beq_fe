@@ -1,0 +1,22 @@
+{
+    "Data": [
+        {
+            "Id": 1,
+            "Color": "red",
+            "ActivityDescription": "Created a new post",
+            "IpAddress": "192.168.1.1",
+            "ModuleName": "User Activity",
+            "CreatedAt": "2025-01-01T10:00:00Z",
+            "UserName": "John Doe"
+        },
+        {
+            "Id": 2,
+            "Color": "blue",
+            "ActivityDescription": "Liked a post",
+            "IpAddress": "192.168.1.2",
+            "ModuleName": "User Activity",
+            "CreatedAt": "2025-01-02T12:00:00Z",
+            "UserName": "Gerson Rey"
+        }
+    ]
+}

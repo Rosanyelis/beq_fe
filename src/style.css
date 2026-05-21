@@ -1,0 +1,13 @@
+.swal2-popup .swal2-cancel {
+  color: white !important;
+}
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm) {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+
+label, .form-floating > .form-select ~ label::after, .form-floating > .form-control:focus ~ label::after, .form-floating > .form-control:not(:placeholder-shown) ~ label::after, .form-floating > .form-select:focus ~ label::after, .form-floating > .form-select:not(:placeholder-shown) ~ label::after {
+  background-color: transparent !important;
+}
+

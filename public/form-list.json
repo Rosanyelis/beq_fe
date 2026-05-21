@@ -1,0 +1,121 @@
+{
+  "Data": [
+    {
+      "Id": 1,
+      "Titulo": "Formulario 5: Cuestionario PCP",
+      "Categoria": "Homo",
+      "Subcategoria": "Encuesta",
+      "U_Creacion": "usuario",
+      "Puntaje": 100,
+      "Estado": "Activo",
+      "CreatedAt": "2025-02-20T10:05:00Z",
+      "CreatedByName": "usuario",
+      "LastModifiedByName": "usuario",
+      "LastModifiedAt": "2025-02-20T10:05:00Z",
+      "Encuesta": [
+        {
+          "Id": 1,
+          "Titulo": "Infraestrutua",
+          "Tipo": "Pestaña",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 2,
+          "Titulo": "Infraestrutua 2",
+          "Tipo": "Contenedor",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 3,
+          "Titulo": "Infraestrutua 3",
+          "Tipo": "Pregunta",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Titulo": "Formulario 5: Cuestionario PCP",
+      "Categoria": "Homo",
+      "Subcategoria": "Simple",
+      "U_Creacion": "usuario",
+      "Puntaje": 50,
+      "Estado": "Activo",
+      "CreatedAt": "2025-02-19T15:35:00Z",
+      "CreatedByName": "usuario",
+      "LastModifiedByName": "usuario",
+      "LastModifiedAt": "2025-02-19T15:35:00Z",
+      "Encuesta": [
+        {
+          "Id": 1,
+          "Titulo": "Infraestrutua",
+          "Tipo": "Pestaña",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 2,
+          "Titulo": "Infraestrutua 2",
+          "Tipo": "Contenedor",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 3,
+          "Titulo": "Infraestrutua 3",
+          "Tipo": "Pregunta",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Titulo": "Formulario 5: Cuestionario PCP",
+      "Categoria": "Calidda",
+      "Subcategoria": "Simple",
+      "U_Creacion": "usuario",
+      "Puntaje": 70,
+      "Estado": "Inactivo",
+      "CreatedAt": "2025-02-18T09:25:00Z",
+      "CreatedByName": "usuario",
+      "LastModifiedByName": "usuario",
+      "LastModifiedAt": "2025-02-18T09:25:00Z",
+      "Encuesta": [
+        {
+          "Id": 1,
+          "Titulo": "Infraestrutua",
+          "Tipo": "Pestaña",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 2,
+          "Titulo": "Infraestrutua 2",
+          "Tipo": "Contenedor",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        },
+        {
+          "Id": 3,
+          "Titulo": "Infraestrutua 3",
+          "Tipo": "Pregunta",
+          "TipoCategoria": "Con Puntaje",
+          "CreatedAt": "2025-02-20T10:05:00Z",
+          "Estado": "Activo"
+        }
+      ]
+    }
+  ]
+}

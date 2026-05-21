@@ -1,0 +1,37 @@
+{
+    "ProfileData": [
+        {
+            "id": 1,
+            "name": "Administrador",
+            "avatar": "homologacion/user1.png",
+            "description": "",
+            "initials": {
+                "label": "A",
+                "state": "success"
+            },
+            "state": "activo"
+        },
+        {
+            "id": 2,
+            "name": "Administrador Master",
+            "avatar": "homologacion/user2.png",
+            "description": "",
+            "initials": {
+                "label": "AM",
+                "state": "success"
+            },
+            "state": "activo"
+        },
+        {
+            "id": 3,
+            "name": "Asistente Comercial",
+            "description": "",
+            "avatar": "",
+            "initials": {
+                "label": "AC",
+                "state": "success"
+            },
+            "state": "activo"
+        }
+    ]
+}
